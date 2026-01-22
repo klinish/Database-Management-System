@@ -9,14 +9,8 @@ def inp():
 			exit()
 	rollnos.append(rollno)
 	name = input("name")
-	for i in names:
-		if i == name:
-			exit()
 	names.append(name)
 	marks = int(input("marks"))
-	for i in mark:
-		if i == marks:
-			exit()
 	mark.append(marks)
 
 	conn = s.connect("database1.db")
@@ -38,4 +32,5 @@ def inp():
 	if option =='n':
 		exit()
 	conn.close()
+
 inp()
